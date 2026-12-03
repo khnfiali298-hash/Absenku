@@ -1,0 +1,85 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated employee profile containing display name for AbsenKu.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase Auth UID of the owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Employee display name shown in the AbsenKu header (1-30 characters)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server-generated creation timestamp (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server-generated last update timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["userId", "displayName", "createdAt", "updatedAt"]
+    },
+    "AttendanceRecord": {
+      "title": "AttendanceRecord",
+      "description": "Daily work check-in record for a user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase Auth UID of the owner."
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "Local date identifier in YYYY-MM-DD format, matching the document ID."
+        },
+        "dateFormatted": {
+          "type": "string",
+          "description": "Indonesian formatted date string (e.g., Kamis, 3 Desember 2026)."
+        },
+        "timeFormatted": {
+          "type": "string",
+          "description": "Check-in time in HH:mm:ss format."
+        },
+        "monthKey": {
+          "type": "string",
+          "description": "Year and month identifier in YYYY-MM format for monthly statistics."
+        },
+        "timestampMillis": {
+          "type": "integer",
+          "description": "Epoch timestamp in milliseconds when check-in occurred."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server-generated creation timestamp (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "dateKey",
+        "dateFormatted",
+        "timeFormatted",
+        "monthKey",
+        "timestampMillis",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user profile document storing displayName."
+    },
+    "/users/{userId}/attendance/{recordId}": {
+      "schema": { "$ref": "#/entities/AttendanceRecord" },
+      "description": "Per-user daily attendance check-in records keyed by YYYY-MM-DD."
+    }
+  }
+}

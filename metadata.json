@@ -1,0 +1,6 @@
+{
+  "name": "AbsenKu",
+  "description": "Aplikasi absensi kerja praktis untuk mencatat jam berangkat kerja harian, statistik kehadiran bulanan, dan riwayat absensi secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">AbsenKu</string>
+    <string name="brand_tagline">AbsenKilat</string>
+    <string name="welcome_greeting">Selamat Datang,</string>
+    <string name="default_user_name">Karyawan</string>
+    <string name="edit_name_content_description">Ubah Nama</string>
+    <string name="status_not_checked_in">Belum Absen Hari Ini</string>
+    <string name="status_checked_in">Sudah Absen Hari Ini</string>
+    <string name="action_check_in_title">Saya Berangkat Kerja</string>
+    <string name="action_check_in_subtitle">Ketuk kotak untuk mencentang</string>
+    <string name="action_checked_in_title">Sudah Berangkat Kerja</string>
+    <string name="action_checked_in_subtitle">Ketuk untuk membatalkan absen</string>
+    <string name="recorded_time_label">Jam Berangkat:</string>
+    <string name="stat_monthly_title">Hadir Bulan Ini</string>
+    <string name="stat_monthly_unit">Hari</string>
+    <string name="stat_total_title">Total Riwayat</string>
+    <string name="stat_total_unit">Catatan</string>
+    <string name="history_section_title">Riwayat Berangkat Kerja</string>
+    <string name="action_clear_history">Hapus Riwayat</string>
+    <string name="history_empty_title">Belum ada catatan absensi</string>
+    <string name="history_empty_subtitle">Ketuk tombol di atas untuk mencatat kehadiran kerja Anda hari ini.</string>
+    <string name="history_today_badge">Hari Ini</string>
+    <string name="history_recorded_badge">Tercatat</string>
+    <string name="modal_cancel_title">Batalkan Absen Hari Ini?</string>
+    <string name="modal_cancel_description">Anda sudah tercatat berangkat kerja hari ini. Apakah Anda yakin ingin menghapus tanda centang absensi hari ini?</string>
+    <string name="modal_cancel_confirm">Ya, Batalkan Absen</string>
+    <string name="modal_clear_title">Hapus Semua Riwayat?</string>
+    <string name="modal_clear_description">Seluruh catatan riwayat berangkat kerja Anda akan dihapus secara permanen dari perangkat ini. Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="modal_clear_confirm">Ya, Hapus Semua</string>
+    <string name="modal_edit_name_title">Ubah Nama Pengguna</string>
+    <string name="modal_edit_name_description">Masukkan nama yang akan ditampilkan di kartu absensi Anda.</string>
+    <string name="modal_edit_name_label">Nama Lengkap / Panggilan</string>
+    <string name="modal_edit_name_placeholder">Contoh: Budi Santoso</string>
+    <string name="modal_edit_name_confirm">Simpan Nama</string>
+    <string name="modal_cancel_button">Batal</string>
+    <string name="splash_logo_content_description">Logo FII DEV</string>
+</resources>
